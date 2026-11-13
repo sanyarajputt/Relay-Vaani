@@ -1,0 +1,6 @@
+scenario,requests,duration_seconds,offered_rate_rps,success_count,success_percent,rate_limited_count,rate_limited_percent,timeout_count,timeout_percent,retries_per_request,peak_in_flight,total_p50_ms,total_p95_ms,total_p99_ms
+steady,12,6.012,1.996,10,83.33,2,16.67,0,0.0,0.0,2,425.0,627.5,645.5
+burst,20,0.66,30.289,10,50.0,10,50.0,0,0.0,0.0,10,425.0,627.5,645.5
+sustained_overload,40,2.024,19.763,10,25.0,30,75.0,0,0.0,0.0,7,425.0,627.5,645.5
+halved_rpm_limit,12,6.005,1.998,5,41.67,7,58.33,0,0.0,0.0,1,300.0,390.0,398.0
+daily_budget_exhausted,8,0.303,26.405,3,37.5,5,62.5,0,0.0,0.0,4,250.0,295.0,299.0

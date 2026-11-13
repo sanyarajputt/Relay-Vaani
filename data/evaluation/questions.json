@@ -1,0 +1,108 @@
+
+[
+  {
+    "id": "ATTN_01",
+    "question": "Why does the Transformer architecture eliminate recurrence?",
+    "expected_paper": "1706.03762",
+    "expected_version": 7,
+    "support_criteria": "Explains the motivation for replacing recurrent sequence processing, including parallelization and sequence modeling."
+  },
+  {
+    "id": "ATTN_02",
+    "question": "How does self-attention allow a position to incorporate information from other positions?",
+    "expected_paper": "1706.03762",
+    "expected_version": 7,
+    "support_criteria": "Explains how queries, keys and values are used to calculate attention-weighted representations."
+  },
+  {
+    "id": "ATTN_03",
+    "question": "Why does the Transformer use positional encodings?",
+    "expected_paper": "1706.03762",
+    "expected_version": 7,
+    "support_criteria": "Explains how positional information is introduced because the architecture has no recurrence or convolution."
+  },
+  {
+    "id": "ATTN_04",
+    "question": "What is the purpose of multi-head attention?",
+    "expected_paper": "1706.03762",
+    "expected_version": 7,
+    "support_criteria": "Explains how multiple attention heads learn or attend to information from different representation subspaces or positions."
+  },
+  {
+    "id": "ATTN_05",
+    "question": "How does the computational complexity of self-attention compare with recurrent layers?",
+    "expected_paper": "1706.03762",
+    "expected_version": 7,
+    "support_criteria": "Compares computational complexity, sequential operations and maximum path length using the paper's analysis."
+  },
+  {
+    "id": "MOSHI_01",
+    "question": "What limitations of conventional spoken-dialogue pipelines does Moshi address?",
+    "expected_paper": "2410.00037",
+    "expected_version": 1,
+    "support_criteria": "Identifies limitations of traditional cascaded speech recognition, language modelling and speech synthesis approaches."
+  },
+  {
+    "id": "MOSHI_02",
+    "question": "How does Moshi achieve full-duplex spoken dialogue?",
+    "expected_paper": "2410.00037",
+    "expected_version": 1,
+    "support_criteria": "Explains simultaneous listening and speaking, including the model's handling of audio streams."
+  },
+  {
+    "id": "MOSHI_03",
+    "question": "What roles do semantic and acoustic tokens play in Moshi?",
+    "expected_paper": "2410.00037",
+    "expected_version": 1,
+    "support_criteria": "Distinguishes semantic representations from acoustic token representations and explains their roles in speech generation."
+  },
+  {
+    "id": "MOSHI_04",
+    "question": "What is Mimi, and how does it contribute to Moshi?",
+    "expected_paper": "2410.00037",
+    "expected_version": 1,
+    "support_criteria": "Explains Mimi's role as the audio codec and its relevant design characteristics in the Moshi system."
+  },
+  {
+    "id": "MOSHI_05",
+    "question": "How does inner monologue combine text and audio generation?",
+    "expected_paper": "2410.00037",
+    "expected_version": 1,
+    "support_criteria": "Explains how text-related semantic output and audio-related output are coordinated in Moshi."
+  },
+  {
+    "id": "HNET_01",
+    "question": "What problem is H-Net designed to solve?",
+    "expected_paper": "2507.07955",
+    "expected_version": 2,
+    "support_criteria": "Explains the motivation for dynamic sequence compression and the limitations of fixed or static tokenization."
+  },
+  {
+    "id": "HNET_02",
+    "question": "How does dynamic chunking determine chunk boundaries?",
+    "expected_paper": "2507.07955",
+    "expected_version": 2,
+    "support_criteria": "Explains how H-Net identifies boundaries or segments in a sequence dynamically."
+  },
+  {
+    "id": "HNET_03",
+    "question": "How does hierarchical processing reduce sequence length?",
+    "expected_paper": "2507.07955",
+    "expected_version": 2,
+    "support_criteria": "Explains how the hierarchical representation reduces the number of units processed at higher levels."
+  },
+  {
+    "id": "HNET_04",
+    "question": "How does H-Net differ from static chunking approaches?",
+    "expected_paper": "2507.07955",
+    "expected_version": 2,
+    "support_criteria": "Compares learned or adaptive segmentation with fixed-size chunk boundaries."
+  },
+  {
+    "id": "HNET_05",
+    "question": "How does H-Net preserve autoregressive properties?",
+    "expected_paper": "2507.07955",
+    "expected_version": 2,
+    "support_criteria": "Explains the paper's treatment of autoregressive sequence modelling and causal generation."
+  }
+]
